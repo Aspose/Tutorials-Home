@@ -12,13 +12,7 @@ url: /id/
 
 # Tutorial dan Contoh Kode untuk Setiap Produk Aspose
 
-Tutorial praktis dan contoh kode khusus produk, untuk lebih dari 20 pustaka Aspose, di .NET, Java, Python, dan lainnya. Pilih produk di bawah ini untuk memulai.
-
----
-
 {{< product-grid >}}
-
----
 
 ## Butuh Bantuan?
 

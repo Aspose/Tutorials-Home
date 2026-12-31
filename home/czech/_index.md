@@ -12,13 +12,7 @@ url: /cs/
 
 # Návody a příklady kódu pro každý produkt Aspose
 
-Praktické návody a příklady kódu pro jednotlivé produkty, pro více než 20 knihoven Aspose, v .NET, Java, Python a dalších. Vyberte produkt níže a začněte.
-
----
-
 {{< product-grid >}}
-
----
 
 ## Potřebujete pomoc?
 

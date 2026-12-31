@@ -12,13 +12,7 @@ url: /tr/
 
 # Her Aspose Ürünü için Eğitimler ve Kod Örnekleri
 
-.NET, Java, Python ve daha fazlasında, 20'den fazla Aspose kütüphanesi için pratik, ürüne özel eğitimler ve kod örnekleri. Başlamak için aşağıdan bir ürün seçin.
-
----
-
 {{< product-grid >}}
-
----
 
 ## Yardıma mı ihtiyacınız var?
 

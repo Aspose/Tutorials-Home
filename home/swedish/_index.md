@@ -12,13 +12,7 @@ url: /sv/
 
 # Handledningar och kodexempel för varje Aspose-produkt
 
-Praktiska, produktspecifika handledningar och kodexempel för över 20 Aspose-bibliotek, i .NET, Java, Python och mer. Välj en produkt nedan för att komma igång.
-
----
-
 {{< product-grid >}}
-
----
 
 ## Behöver du hjälp?
 
