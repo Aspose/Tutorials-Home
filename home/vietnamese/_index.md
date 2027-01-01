@@ -12,13 +12,7 @@ url: /vi/
 
 # Hướng dẫn và ví dụ mã cho mọi sản phẩm Aspose
 
-Hướng dẫn thực tế và ví dụ mã theo từng sản phẩm, cho hơn 20 thư viện Aspose, trên .NET, Java, Python và hơn thế nữa. Chọn một sản phẩm bên dưới để bắt đầu.
-
----
-
 {{< product-grid >}}
-
----
 
 ## Cần trợ giúp?
 

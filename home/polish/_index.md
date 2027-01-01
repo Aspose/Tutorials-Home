@@ -12,13 +12,7 @@ url: /pl/
 
 # Samouczki i przykłady kodu dla każdego produktu Aspose
 
-Praktyczne samouczki i przykłady kodu dla poszczególnych produktów, dla ponad 20 bibliotek Aspose, w .NET, Java, Python i innych. Wybierz produkt poniżej, aby rozpocząć.
-
----
-
 {{< product-grid >}}
-
----
 
 ## Potrzebujesz pomocy?
 

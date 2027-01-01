@@ -12,13 +12,7 @@ url: /
 
 # Tutorials & Code Examples for Every Aspose Product
 
-Practical, product-specific tutorials and code examples for 20+ Aspose libraries, in .NET, Java, Python and more. Pick a product below to get started.
-
----
-
 {{< product-grid >}}
-
----
 
 ## Need Help?
 

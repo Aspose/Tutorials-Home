@@ -12,13 +12,7 @@ url: /hu/
 
 # Oktatóanyagok és kódpéldák minden Aspose termékhez
 
-Gyakorlati, termékspecifikus oktatóanyagok és kódpéldák több mint 20 Aspose könyvtárhoz, .NET, Java, Python és más nyelveken. Válasszon egy terméket alább a kezdéshez.
-
----
-
 {{< product-grid >}}
-
----
 
 ## Segítségre van szüksége?
 
